@@ -14,7 +14,10 @@
 
 ```
 principles/
-  README.md            # 核心通用原則（所有系統共用）
+  README.md            # 核心通用原則（所有系統共用，正本）
+skills/
+  design-system-principles/
+    SKILL.md           # 同一份原則的 Claude skill 版
 systems/
   <代號>/
     README.md          # 這套系統的使用規範（Claude 匯入時的入口）
@@ -35,3 +38,10 @@ systems/
 ## 匯入 Claude
 
 把 `systems/<代號>/` 整個資料夾壓縮成 zip，交給 Claude 匯入即可。
+
+## Claude skill
+
+`skills/design-system-principles/SKILL.md` 是核心通用原則的 skill 版，裝進 Claude 後，做任何設計系統都會自動套用，只追問各系統自己的特色。
+
+- 修改原則時，`principles/README.md` 和 `SKILL.md` 要一起改。
+- 改完後把 `SKILL.md` 重新匯入 Claude（或請 Claude 更新這個 skill），帳號裡的版本才會跟上。

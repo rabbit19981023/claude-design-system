@@ -2,6 +2,8 @@
 
 我的設計系統集合（monorepo）。每套設計系統放在 `systems/<代號>/`，彼此獨立，可以單獨匯入 Claude 的 Design System。
 
+所有設計系統共同遵守 [核心通用原則](principles/README.md)；各系統的 README 只寫自己的風格特色。
+
 ## 目前的設計系統
 
 | 代號 | 名稱 | 說明 |
@@ -11,6 +13,8 @@
 ## 目錄結構
 
 ```
+principles/
+  README.md            # 核心通用原則（所有系統共用）
 systems/
   <代號>/
     README.md          # 這套系統的使用規範（Claude 匯入時的入口）
@@ -23,9 +27,10 @@ systems/
 
 ## 新增一套設計系統
 
-1. 建立 `systems/<代號>/`，代號用小寫英文與連字號。
-2. 放入該系統匯出的檔案，至少要有 `README.md` 和 `tokens.json`。
-3. 在上面的表格加一列。
+1. 先讀 [核心通用原則](principles/README.md)，照最後的檢查清單做。
+2. 建立 `systems/<代號>/`，代號用小寫英文與連字號。
+3. 放入該系統匯出的檔案，至少要有 `README.md` 和 `tokens.json`。
+4. 在上面的表格加一列。
 
 ## 匯入 Claude
 

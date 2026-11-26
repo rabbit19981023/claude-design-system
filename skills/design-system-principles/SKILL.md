@@ -5,7 +5,7 @@ description: 打造、修改或匯入任何設計系統時使用：套用使用�
 
 # 設計系統核心通用原則
 
-使用者有一組所有設計系統共用的原則，不想每次重講。正本在 GitHub monorepo `rabbit19981023/claude-design-system` 的 `principles/README.md`；下面是同一份內容，兩邊不一致時以 repo 為準。
+使用者有一組所有設計系統共用的原則，不想每次重講。這個檔案就是唯一的正本，放在 GitHub monorepo `rabbit19981023/claude-design-system` 的 `skills/design-system-principles/SKILL.md`；Claude 帳號裡的 skill 是從這裡匯入的副本。
 
 ## 怎麼用
 

@@ -2,7 +2,7 @@
 
 我的設計系統集合（monorepo）。每套設計系統放在 `systems/<代號>/`，彼此獨立，可以單獨匯入 Claude 的 Design System。
 
-所有設計系統共同遵守 [核心通用原則](principles/README.md)；各系統的 README 只寫自己的風格特色。
+所有設計系統共同遵守 [核心通用原則](skills/design-system-principles/SKILL.md)；各系統的 README 只寫自己的風格特色。
 
 ## 目前的設計系統
 
@@ -13,11 +13,9 @@
 ## 目錄結構
 
 ```
-principles/
-  README.md            # 核心通用原則（所有系統共用，正本）
 skills/
   design-system-principles/
-    SKILL.md           # 同一份原則的 Claude skill 版
+    SKILL.md           # 核心通用原則（唯一正本，也是 Claude skill）
 systems/
   <代號>/
     README.md          # 這套系統的使用規範（Claude 匯入時的入口）
@@ -30,7 +28,7 @@ systems/
 
 ## 新增一套設計系統
 
-1. 先讀 [核心通用原則](principles/README.md)，照最後的檢查清單做。
+1. 先讀 [核心通用原則](skills/design-system-principles/SKILL.md)，照最後的檢查清單做。
 2. 建立 `systems/<代號>/`，代號用小寫英文與連字號。
 3. 放入該系統匯出的檔案，至少要有 `README.md` 和 `tokens.json`。
 4. 在上面的表格加一列。
@@ -39,9 +37,9 @@ systems/
 
 把 `systems/<代號>/` 整個資料夾壓縮成 zip，交給 Claude 匯入即可。
 
-## Claude skill
+## 核心通用原則與 Claude skill
 
-`skills/design-system-principles/SKILL.md` 是核心通用原則的 skill 版，裝進 Claude 後，做任何設計系統都會自動套用，只追問各系統自己的特色。
+原則只有一份：[`skills/design-system-principles/SKILL.md`](skills/design-system-principles/SKILL.md)。它同時是 Claude skill，裝進 Claude 後，做任何設計系統都會自動套用，只追問各系統自己的特色。
 
-- 修改原則時，`principles/README.md` 和 `SKILL.md` 要一起改。
-- 改完後把 `SKILL.md` 重新匯入 Claude（或請 Claude 更新這個 skill），帳號裡的版本才會跟上。
+- 要改原則，只改這個檔案。
+- 改完後把它重新匯入 Claude（或請 Claude 更新這個 skill），帳號裡的副本才會跟上。

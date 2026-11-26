@@ -1,0 +1,61 @@
+{
+  "manifestVersion": 3,
+  "name": "暖紙墨綠",
+  "namespace": "Nuanzhi",
+  "files": [
+    "components/Badge/README.md",
+    "components/Button/README.md",
+    "components/Callout/README.md",
+    "components/Card/README.md",
+    "components/CodeBlock/README.md",
+    "components/Flow/README.md",
+    "components/Note/README.md",
+    "components/StatusList/README.md",
+    "components/bundle.css",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "Badge",
+      "group": "狀態",
+      "summary": "一到四個字的狀態膠囊，顏色代表意思，不拿來裝飾。"
+    },
+    {
+      "name": "Button",
+      "group": "操作",
+      "summary": "手繪歪框的按鈕：預設是安靜的外框按鈕，nz-btn-primary 是墨綠填色，一個畫面最多一個。"
+    },
+    {
+      "name": "Callout",
+      "group": "提示",
+      "summary": "一兩句話的重點提醒，放在相關段落的正下方；預設是 warn（注意），另有 info、bad、ok。"
+    },
+    {
+      "name": "Card",
+      "group": "容器",
+      "summary": "一個小主題的容器：標題加一兩句說明，常用來並排比較兩三個選項。"
+    },
+    {
+      "name": "CodeBlock",
+      "group": "程式碼",
+      "summary": "程式碼區塊：跟頁面同色調、只深一階的底，工整的小圓角，不用手繪框。"
+    },
+    {
+      "name": "Flow",
+      "group": "圖解",
+      "summary": "手繪的橫向流程圖：節點是手寫字加歪框，箭頭是微彎的手畫線，用來講「誰傳給誰」。"
+    },
+    {
+      "name": "Note",
+      "group": "圖解",
+      "summary": "手寫便利貼：貼在圖旁邊的一句提醒，像在白板上隨手補的註記。"
+    },
+    {
+      "name": "StatusList",
+      "group": "狀態",
+      "summary": "一列一個項目的狀態清單：ID、標題、狀態膠囊，用在上版盤點、決定清單、驗收結果。"
+    }
+  ],
+  "assetGroups": []
+}

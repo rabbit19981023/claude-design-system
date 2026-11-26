@@ -1,0 +1,81 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>暖紙墨綠</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@700&family=Noto+Sans+TC:wght@400&display=swap">
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--page); color:var(--ink); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; width:960px; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; }
+  .b-accent { fill:var(--accent); }
+  .b-ink { fill:var(--ink); }
+  .b-mark { fill:var(--highlight); }
+  .b-warn { fill:var(--warn); }
+  .dot { fill:var(--accent); }
+  .words { position:absolute; left:var(--space-6); bottom:var(--space-6); max-width:440px; }
+  .name { margin:0; font-family:var(--font-hand); font-size:104px; line-height:.95; font-weight:700; color:var(--ink); }
+  .tag { margin:var(--space-2) 0 0 4px; font-size:14px; line-height:20px; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      accent 152x252 slab bled off the top (the brand's ink-green, largest) · ink 200x176 bled off the right (the paper's ink, inverts per theme) · highlight 96x128 tint (marker yellow, the only tint that stays visible on the dark grounds) · warn 64x16 pill once (it only ever means "in progress")
+  arrangement one tall slab with two satellites, bottoms on one line at y=232; gutters space-4; the pill a space-4 step below
+  pattern     dot grid, from "technical docs on paper": accent dots at a space-4 (16px) pitch, 35 of them, cut onto the highlight block like engineering grid paper
+  scales      sides in space-2 multiples; gutters space-4; pitch space-4; block corners drawn from wobble-lg (18/6/22/5 px), pill corners radius-pill (half its height)
+-->
+<path class="b-accent" d="M42,-20 Q100.0,-18.5 170,-20 Q176,-20 176,-14 Q174.8,106.0 176,210 Q176,232 154,232 Q100.0,233.8 29,232 Q24,232 24,227 Q22.6,106.0 24,-2 Q24,-20 42,-20Z"/>
+<path class="b-mark" d="M198,104 Q240.0,105.5 268,104 Q288,104 288,124 Q286.8,168.0 288,227 Q288,232 283,232 Q240.0,233.8 208,232 Q192,232 192,216 Q190.6,168.0 192,110 Q192,104 198,104Z"/>
+<path class="b-ink" d="M326,56 Q404.0,57.5 499,56 Q504,56 504,61 Q502.8,144.0 504,214 Q504,232 486,232 Q404.0,233.8 310,232 Q304,232 304,226 Q302.6,144.0 304,78 Q304,56 326,56Z"/>
+<rect class="b-warn" x="24" y="248" width="64" height="16" rx="8"/>
+<circle class="dot" cx="208" cy="120" r="2.5"/>
+<circle class="dot" cx="208" cy="136" r="2.5"/>
+<circle class="dot" cx="208" cy="152" r="2.5"/>
+<circle class="dot" cx="208" cy="168" r="2.5"/>
+<circle class="dot" cx="208" cy="184" r="2.5"/>
+<circle class="dot" cx="208" cy="200" r="2.5"/>
+<circle class="dot" cx="208" cy="216" r="2.5"/>
+<circle class="dot" cx="224" cy="120" r="2.5"/>
+<circle class="dot" cx="224" cy="136" r="2.5"/>
+<circle class="dot" cx="224" cy="152" r="2.5"/>
+<circle class="dot" cx="224" cy="168" r="2.5"/>
+<circle class="dot" cx="224" cy="184" r="2.5"/>
+<circle class="dot" cx="224" cy="200" r="2.5"/>
+<circle class="dot" cx="224" cy="216" r="2.5"/>
+<circle class="dot" cx="240" cy="120" r="2.5"/>
+<circle class="dot" cx="240" cy="136" r="2.5"/>
+<circle class="dot" cx="240" cy="152" r="2.5"/>
+<circle class="dot" cx="240" cy="168" r="2.5"/>
+<circle class="dot" cx="240" cy="184" r="2.5"/>
+<circle class="dot" cx="240" cy="200" r="2.5"/>
+<circle class="dot" cx="240" cy="216" r="2.5"/>
+<circle class="dot" cx="256" cy="120" r="2.5"/>
+<circle class="dot" cx="256" cy="136" r="2.5"/>
+<circle class="dot" cx="256" cy="152" r="2.5"/>
+<circle class="dot" cx="256" cy="168" r="2.5"/>
+<circle class="dot" cx="256" cy="184" r="2.5"/>
+<circle class="dot" cx="256" cy="200" r="2.5"/>
+<circle class="dot" cx="256" cy="216" r="2.5"/>
+<circle class="dot" cx="272" cy="120" r="2.5"/>
+<circle class="dot" cx="272" cy="136" r="2.5"/>
+<circle class="dot" cx="272" cy="152" r="2.5"/>
+<circle class="dot" cx="272" cy="168" r="2.5"/>
+<circle class="dot" cx="272" cy="184" r="2.5"/>
+<circle class="dot" cx="272" cy="200" r="2.5"/>
+<circle class="dot" cx="272" cy="216" r="2.5"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">暖紙墨綠</h1>
+<p class="tag">低亮度、暖色調、手繪線條的工程文件風格。</p>
+</div>
+</div>
+</body>
+</html>
